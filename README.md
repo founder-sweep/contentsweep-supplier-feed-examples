@@ -21,6 +21,8 @@ Hosted engine feeds-1.0; MCP server reports 1.1.0 and the existing active Regist
 
 Turn recurring supplier CSV/JSONL into an approved destination schema, validate the complete file, and stop for review when its source structure changes.
 
+[Run the sample import](https://mcp.contentsweep.ai/account/sign-in?product=supplier-feeds&source=github&channel=repository&asset=recurring-profile&campaign=supplier-first-import) in the browser. Verify your email, prepare the two-row sample, review the mapping, and explicitly start the evaluation. You can use a trial credit and inspect the normalized JSONL and receipt before trying your own CSV.
+
 [Offer and synthetic demo](https://mcp.contentsweep.ai/imports) · [Integration guide](https://mcp.contentsweep.ai/imports/integrate) · [Request a pilot](https://mcp.contentsweep.ai/imports/pilot?source=github-examples)
 
 Historical recipe evidence records n8n 2.42.5 and an HTTPS first-import proof. Current recurring-template testing and screenshots are in the [review record](N8N_REVIEW.md). Keep existing entry 20893 rather than creating another submission.

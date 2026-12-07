@@ -1,6 +1,6 @@
 ---
 name: supplier-feed-import
-description: "Review recurring supplier CSV/JSONL imports using an approved mapping, validate every record, and stop on structural drift. Use only when this workflow fits the user's request; review unsupported inputs before proceeding."
+description: "Check a recurring supplier CSV or JSONL with the last approved mapping. Preserve text SKUs and exact prices, and stop for review when headers change."
 ---
 
 # Supplier Feeds

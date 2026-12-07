@@ -1,15 +1,15 @@
 # ContentSweep supplier-feed examples
 
 <!-- contentsweep-proven-capability:begin -->
-> Run this week’s supplier catalog through last week’s approved mapping.
+> Reuse last week’s approved supplier mapping on this week’s delivery.
 
-Check a recurring supplier CSV or JSONL with the last approved mapping. Preserve text SKUs and exact prices, and stop for review when headers change.
+Accepted JSONL and job receipts for both deliveries, a review decision for the changed header, and the original job on an exact retry.
 
 Flat CSV/JSONL, approved mappings, 10 MiB, 50,000 records, 100 fields. No automatic destination writes. Five trials per verified organization; $20/10 evaluations or $99/month/100. Completed rejections consume an evaluation; exact retries do not.
 
 Two compatible deliveries reuse one approved profile, preserve SKU 000123 and price 19.90, verify complete output hashes, and stop changed headers. Exact retries reuse the original job.
 
-[Agent setup](https://mcp.contentsweep.ai/imports/integrate) · [Runnable workflow](https://mcp.contentsweep.ai/imports/workflows) · [Recorded output](https://mcp.contentsweep.ai/imports/demos/recurring-profile/expected.json) · [Synthetic demo](https://mcp.contentsweep.ai/imports/demos/recurring-profile)
+[Set up the handoff](https://mcp.contentsweep.ai/imports/integrate#workflow-handoff) · [Runnable workflow](https://mcp.contentsweep.ai/imports/workflows) · [Recorded output](https://mcp.contentsweep.ai/imports/demos/recurring-profile/expected.json) · [Synthetic demo](https://mcp.contentsweep.ai/imports/demos/recurring-profile)
 <!-- contentsweep-proven-capability:end -->
 
 

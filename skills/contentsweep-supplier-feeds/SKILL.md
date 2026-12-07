@@ -1,6 +1,6 @@
 ---
 name: supplier-feed-import
-description: "Check a recurring supplier CSV or JSONL with the last approved mapping. Preserve text SKUs and exact prices, and stop for review when headers change."
+description: "Reuse last week’s approved supplier mapping on this week’s delivery. Check a recurring supplier CSV or JSONL with the last approved mapping. Preserve text SKUs and exact prices, and stop for review when headers change."
 ---
 
 # Supplier Feeds
@@ -36,3 +36,13 @@ Use supplier.csv and profile.json from the public examples repository, preservin
 The operator verifies email at https://mcp.contentsweep.ai/account/sign-in?product=supplier-feeds&source=agent-skill&channel=skills&asset=contentsweep-supplier-feeds&campaign=agent-growth-v1 and creates an organization API key. Keep CONTENTSWEEP_API_KEY private. Streamable HTTP MCP: https://mcp.contentsweep.ai/v1/feeds/mcp/ with X-API-Key. All requests, including initialization/tools/list, need authentication. Anonymous 401 is expected. No OAuth or machine payments are enabled.
 
 Five trials once per verified organization. $20 buys ten evaluations; the optional $99/month offer includes 100 evaluations. A completed rejection also uses one evaluation. Previews, unsupported inputs and platform failures do not consume evaluations. No automatic overages. Hand the operator https://mcp.contentsweep.ai/imports/app?source=agent-skill for funding; purchases need approval of displayed terms. Do not buy automatically or reuse Quality credits.
+
+<!-- contentsweep-workflow-handoff:begin -->
+
+## Workflow handoff
+
+Accepted JSONL and job receipts for both deliveries, a review decision for the changed header, and the original job on an exact retry.
+
+[Example inputs, setup and recorded output](https://mcp.contentsweep.ai/imports/integrate#workflow-handoff).
+
+<!-- contentsweep-workflow-handoff:end -->

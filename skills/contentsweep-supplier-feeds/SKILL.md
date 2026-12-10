@@ -45,4 +45,6 @@ Accepted JSONL and job receipts for both deliveries, a review decision for the c
 
 [Example inputs, setup and recorded output](https://mcp.contentsweep.ai/imports/integrate#workflow-handoff).
 
+[Open the published n8n template](https://n8n.io/workflows/20893-validate-and-normalize-product-feeds-with-contentsweep-feeds-api/)
+
 <!-- contentsweep-workflow-handoff:end -->

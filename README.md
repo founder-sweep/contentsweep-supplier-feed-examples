@@ -63,6 +63,10 @@ For existing Creator Hub entry 20893, use [the submission record](N8N_SUBMISSION
 
 Example assets are published under Apache-2.0. The hosted service is operated separately. No customer files, contacts, keys, or private marketing records are included.
 
+## Run the second delivery
+
+Open [n8n template #20893](https://n8n.io/workflows/20893-validate-and-normalize-product-feeds-with-contentsweep-feeds-api/). The template is free to import. Hosted evaluation uses the credits on your verified organization. Start with an approved delivery, then reuse its profile on the next compatible file. Keep the original evaluation identity for a retry and send a changed header back for operator review. [Run the two-delivery example](https://mcp.contentsweep.ai/imports/workflows)
+
 ## Recurring imports and recovery
 
 Follow the [worked example](https://mcp.contentsweep.ai/imports/workflows) or the

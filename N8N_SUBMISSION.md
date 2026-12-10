@@ -1,6 +1,6 @@
 # Supplier Feeds n8n submission record
 
-Existing entry: [20893](https://creators.n8n.io/workflows/20893). Reuse this entry rather than creating a duplicate. The owner approved this workflow and its documentation on November 8, 2026. The current provider state is recorded in [n8n-submission-status.json](n8n-submission-status.json); owner approval, submission, review and acceptance are separate events.
+The existing [public n8n template #20893](https://n8n.io/workflows/20893-validate-and-normalize-product-feeds-with-contentsweep-feeds-api/) responded on December 10, 2026. The owner approved the reviewed workflow on November 8, 2026. The [submission receipt](n8n-submission-status.json) preserves that earlier review history.
 
 ## Release files
 
